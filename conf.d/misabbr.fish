@@ -15,8 +15,6 @@ abbr -a -- fllist 'flatpak list'
 abbr -a -- flsearch 'flatpak search'
 abbr -a -- flun 'flatpak uninstall'
 abbr -a -- free 'free -mh'
-abbr -a -- Info cht.sh
-#abbr -a -- info tldr
 abbr -a -- instala 'pamac install'
 abbr -a -- ka kate
 abbr -a -- l eza
